@@ -1,0 +1,2 @@
+INSERT INTO doctors (name, specialization, phone, email, availability_status) VALUES
+('Dr. hammad', 'Cardiology', '03001234567', 'ahmed@hospital.com', 'Available');
